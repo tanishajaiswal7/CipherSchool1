@@ -1,0 +1,24 @@
+:root {
+  --bg: #f6f7fb;
+  --panel-bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --button-bg: #eef2ff;
+}
+
+[data-theme='dark'] {
+  --bg: #0b1020;
+  --panel-bg: #0f1724;
+  --text: #e6eef8;
+  --muted: #9aa6bb;
+  --button-bg: #0b1220;
+}
+
+html,body,#root { height:100%; }
+body { margin:0; background:var(--bg); color:var(--text); font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial }
+
+.app-root { height:100% }
+
+/* Sandpack overrides for better UI */
+.sp-preview { height:100%; }
+.sp-wrapper { height:100%; display:flex; flex-direction:column }

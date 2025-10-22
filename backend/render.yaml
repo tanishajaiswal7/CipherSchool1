@@ -1,0 +1,13 @@
+# Render service definition (example)
+services:
+  - type: web
+    name: cipherstudio-backend
+    env: node
+    plan: free
+    buildCommand: "npm install && npm run build || true"
+    startCommand: "npm start"
+    envVars:
+      - key: MONGO_URI
+        value: "${MONGO_URI}"
+      - key: CORS_ORIGIN
+        value: "${CORS_ORIGIN}"

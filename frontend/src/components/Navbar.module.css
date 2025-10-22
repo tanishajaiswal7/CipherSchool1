@@ -1,0 +1,14 @@
+.navbar {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: linear-gradient(90deg, var(--bg) 0%, var(--panel-bg) 100%);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.left { display:flex; align-items:center; gap:12px }
+.logo { font-weight:700 }
+.title { background: transparent; border: none; outline: none; font-size: 16px }
+.right { display:flex; gap:8px; align-items:center }
+.iconBtn { background:var(--button-bg); border:none; padding:8px; border-radius:6px; cursor:pointer }

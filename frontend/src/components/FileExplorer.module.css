@@ -1,0 +1,9 @@
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px }
+.list { list-style:none; padding:0; margin:0 }
+.list li { display:flex; justify-content:space-between; padding:8px; border-radius:6px; cursor:pointer }
+.list li:hover { background: rgba(0,0,0,0.03) }
+.list li.active { background: rgba(0,0,0,0.06); font-weight:600 }
+.path { font-family: monospace; font-size:13px }
+.actions { display:flex; gap:6px }
+.icon { background:transparent; border:none; cursor:pointer }
+.renameRow { display:flex; gap:6px }
